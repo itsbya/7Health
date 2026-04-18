@@ -9,7 +9,7 @@ O **7Health** é um aplicativo de delivery fitness desenvolvido para pessoas que
 
 
 <div align="center">
-	<img src="https://ik.imagekit.io/Outwake/image.webp" title="source: imgur.com" width="50%"/>
+	<img src="https://ik.imagekit.io/o02kjfcyy/Integrantes%20Code7/download.png?updatedAt=1776369521525" width="50%"/>
 </div>
 
 Este projeto foi desenvolvido como parte do **Desafio 02 - Projeto Integrador** para a **Generation Brasil**. O objetivo central é ser um aliado na saúde do usuário, oferecendo pratos pensados para quem pratica atividades físicas ou deseja melhorar seus hábitos alimentares através de uma interface simples e intuitiva.
